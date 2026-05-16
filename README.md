@@ -14,10 +14,11 @@ A simple Todo application built using Python and Docker.
 - Docker
 
 ## Run Using Docker
-
 ```bash
 docker-compose up --build
+```
 
-Author
-
-Aniketh E
+## Author
+**Aniketh E**  
+BCA Student with Add-on Cyber Security  
+GitHub: https://github.com/aniketh910
